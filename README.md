@@ -24,9 +24,16 @@
 | ⚡ | Despliegue con Docker y HTTPS |
 
 ## 🏗️ Arquitectura
-<div align="center">
-<img src="https://mermaid.ink/img/Zmxvd2NoYXJ0IFRECiAgVVtSZWNsdXRhZG9yXSAtLT4gTltOZ2lueF0KICBOIC0tPiBGW0Zyb250ZW5kXQogIE4gLS0-IEFbQVBJIEZhc3RBUEldCiAgQSAtLT4gREJbKFBvc3RncmVTUUwpXQogIEEgLS0-IE1bKE1pbklPKV0KICBjbGFzc0RlZiBuIGZpbGw6IzE0NDc3RSxzdHJva2U6IzJCQzBFNCxjb2xvcjojZmZmCiAgY2xhc3MgQSxEQixGLE0sTixVIG4=?type=png&bgColor=!white&width=900" alt="Diagrama de arquitectura de NexoLaboral" width="100%"/>
-</div>
+```mermaid
+flowchart LR
+  U[Reclutador] --> N[Nginx]
+  N --> F[Frontend]
+  N --> A[API FastAPI]
+  A --> DB[(PostgreSQL)]
+  A --> M[(MinIO)]
+  classDef n fill:#14477E,stroke:#2BC0E4,color:#fff
+  class A,DB,F,M,N,U n
+```
 
 > 🔒 El código es privado. Este repositorio solo muestra el proyecto: no contiene código fuente, credenciales ni datos personales.
 
